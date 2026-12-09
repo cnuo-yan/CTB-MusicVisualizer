@@ -1,7 +1,7 @@
 # CTB-MusicVisualizer
  Python-based visual emotion dictionary for the hearing-impaired. (CTB Research Project)
 
-Tongjian Music: A Music Perception Platform for the Deaf
+Tongjian Music: A Music Perception Platform for the Deaf Based on Multi-modal Interaction
 
 This repository contains the source code for my independent research project submitted to the China Thinks Big (CTB) Global Challenge.
 
